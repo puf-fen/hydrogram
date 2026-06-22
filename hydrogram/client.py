@@ -208,9 +208,9 @@ class Client(Methods):
     #DEVICE_MODEL = f"{platform.python_implementation()} {platform.python_version()}"
     # SYSTEM_VERSION = "Snapdragon 865 5G"
     #SYSTEM_VERSION = f"{platform.system()} {platform.release()}"
-    APP_VERSION    = "Iphone 16 Pro Max"
-    DEVICE_MODEL   = "Puffen Ultra X"
-    SYSTEM_VERSION = "HyperOS X 5G Snapdragon 999"
+    APP_VERSION    = "Iphone 17 Pro Max"
+    DEVICE_MODEL   = "IOS 26.5"
+    SYSTEM_VERSION = "Apple A19 Pro"
 
     LANG_CODE = "en"
 
